@@ -14,7 +14,7 @@ const COOLDOWN_TIME = 3000; // 3 seconds
 const REQUIRED_VOTES = 10;
 
 const HEADER_IMAGE =
-  "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAJCAYAAABT2S4KAAAEvElEQVR4AQCBAH7/AERPtf9DT7b/Qk64/0FOu/8/Tb7/PEzC/zlLxv83Scr/NEjP/zFH1P8uRtj/LEXc/ypE4P8oQ+P/J0Ll/yZC5/8mQuf/J0Ln/yhD5v8qQ+T/LETi/y9F3/8xRtz/NEfY/zdI1f86SdH/PUvN/z9Myv9CTMj/Q03F/0RNxP9FTsP/AIEAfv8ATlWm/01Vp/9MVaj/SlSr/0hTrv9GUrL/Q1G2/0BQu/89Tr//Ok3E/zhMyP81S8z/M0rQ/zJJ0/8xSdX/MEjX/zBI1/8xSdf/MknW/zRK1f82S9L/OEzP/ztNzP8+Tsj/QU/F/0RQwf9HUb7/SVK6/0xTuP9NVLb/TlS0/09Us/8AgQB+/wBcX47/XF6P/1pekP9ZXZP/V1yW/1Rbmv9SWp7/T1mj/0xYp/9JV6z/R1aw/0RVtP9CVLj/QVO7/0BTvf8/Ur7/P1K//0BTv/9BU77/Q1S8/0VVuv9IVrf/Sle0/01YsP9RWaz/VFup/1Zcpf9ZXaL/W16f/11enf9eX5v/Xl+b/wCBAH7/AGlnef9oZ3r/Z2Z7/2Zmfv9kZYH/YWSF/19jif9cYo3/WWCS/1Zfl/9UXpv/UV2f/09do/9OXKX/TVyo/0xbqf9NXKr/TVyp/09cqP9RXaf/U16k/1Vfof9YYJ7/W2Ka/15jlv9hZJP/ZGWP/2dmjP9pZ4n/a2iH/2xphv9saYX/AIEAfv8Abmpw/25qcf9sanP/a2l1/2loef9mZ3z/ZGaB/2Flhf9eZIr/XGOO/1likv9XYZb/VWCa/1Ngnf9TYJ//UmCg/1Jgof9TYKH/VWGg/1dinv9ZY5v/W2SY/15llf9iZpH/ZWiN/2hpiv9raob/bWuD/29sgP9xbX7/cm58/3NufP8AgQB+/wBpZ3n/aGd6/2dme/9mZn7/ZGWB/2Jkhf9fY4n/XGKN/1lhkv9XYJb/VF+b/1Jenv9QXqL/T12l/05dp/9OXaj/Tl2p/09eqP9QX6f/UmCl/1Vho/9XYqD/WmOc/15lmf9hZpX/ZGeR/2dpjv9paor/bGuI/21shf9vbIT/b2yD/wCBAH7/AFxfjv9cXo//W16Q/1lek/9XXZb/VVya/1Jbnv9QWqL/TVmn/0pYq/9IV6//Rlez/0RWt/9DVrr/QlW8/0JWvf9CVr3/Q1a9/0RXvP9GWLr/SVm4/0xbtP9PXLH/Ul6t/1Vfqf9YYab/W2Ki/15jn/9gZJz/YmWa/2NlmP9kZpf/AIEAfv8ATlWm/01Vp/9MVaj/SlSr/0hTrv9GU7L/RFK2/0FRuv8+UL//PE/D/zlOx/83Tcv/Nk3P/zRN0f80TdP/M03V/zRN1f81TtX/Nk/U/zhQ0v87Uc//PlLM/0FUyf9EVcX/R1fB/0pYvf9NWrn/UFu2/1Jcs/9UXbH/VV2w/1Zdr/8BgQB+/wBET7X/RE+2/0JPuP9BTrr/P02+/z1Nwf86TMX/OEvK/zVKzv8ySdP/MEjX/y5H2/8sR97/K0fh/ypH4/8qR+T/Kkfl/ytI5P8tSeP/L0rh/zJL3/80Tdv/OE7Y/ztQ1P8+UdD/QVPM/0RUyf9HVcb/SVbD/0tXwf9MWL//TVi+/4V9m9j22UwqAAAAAElFTkSuQmCC";
+  "https://cdn.discordapp.com/attachments/1578665337497591869/1580356210413019207/6AB53A3F-4FBA-45A8-854B-209A1B6B48F9.png?ex=6b29ad6a&is=6b285bea&hm=d6e815a80c74c874e84e7ca952a20a95275d996951cce43d9f4afc3c5320f1ed&";
 
 const CHANNEL_ID = "1561476265691582647";
 
@@ -36,7 +36,7 @@ function buildVotePanel(sessionId, count, hasVoted) {
       new TextDisplayBuilder().setContent([
         "# Georgia State Roleplay Session Vote",
         "> A session vote has been initiated! Please click the *vote* button to show our staff that you are interested in joining the session!",
-        "> Make sure to read over our rules prior to joining! Those can be found in ",
+        "> Make sure to read over our rules prior to joining! Those can be found in https://discord.com/channels/1558632223358455808/1558632225023459329.",
       ].join("\n"))
     )
     .addSeparatorComponents(new SeparatorBuilder())
