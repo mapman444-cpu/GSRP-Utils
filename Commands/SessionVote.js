@@ -60,7 +60,7 @@ module.exports = {
                         [
                             "# Georgia State Roleplay Session Vote",
                             "> A session vote has been initiated! Click the *vote* button below to show our staff that you are interested in joining the session!",
-                            "> Make sure to read over our rules prior to joining! Those can be found in https://discord.com/channels/1556394472445845519/1556419599384313966.",
+                            "> Make sure to read over our rules prior to joining! Those can be found in https://discord.com/channels/1558632223358455808/1558632225023459329.",
                         ].join("\n")
                     )
                 )
