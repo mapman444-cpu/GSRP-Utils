@@ -13,7 +13,7 @@ const {
 const crypto = require("crypto");
 
 const channelId = "1561476265691582647";
-const allowedRole = "1558632223501193235";
+const allowedRole = "1558632223488348252";
 
 module.exports = {
     roles: [allowedRole],

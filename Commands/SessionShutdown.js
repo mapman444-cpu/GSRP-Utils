@@ -15,7 +15,7 @@ const {
 const SessionsModel = require("../Database/Models/SessionSchema.js");
 
 const channelId = "1561476265691582647";
-const allowedRole = "1558632223501193235";
+const allowedRole = "1558632223488348252";
 const notificationRoleId = "1558632223370907717";
 
 const headerImage =
